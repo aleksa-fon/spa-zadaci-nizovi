@@ -44,6 +44,11 @@ public class Nizovi {
 
     //5. zadatak: Inverzija niza
     public int invertujNiz(int niz[]){
-
+        for(int i = 0; i<niz.length/2; i++){
+            int pom = niz[i];
+            niz[i] = niz[niz.length-i-1];
+            niz[niz.length-i-1] = pom;
+        }
+        return niz;
     }
 }
