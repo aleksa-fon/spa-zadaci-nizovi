@@ -85,4 +85,11 @@ public class Nizovi {
         }
         return e1+e2+e3;
     }
+
+    //8. zadatak: prozivod tri najveća. Koristi se isti model sa stekom, smo u return ide e1*e2*e3
+
+    //9. zadatak: traže se indeksi. Isti model kao sa e.
+
+    
 }
+
