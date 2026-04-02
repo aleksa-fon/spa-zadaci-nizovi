@@ -53,7 +53,7 @@ public class Nizovi {
     }
 
     //6. zadatak: sortiranje u rastućem porteku
-    public int sortirajRastuce(int niz[]){
+    public void sortirajRastuce(int niz[]){
         for(int i = 0; i<niz.length-1; i++){
             for(int j = i+1; j<niz.length;j++){
                 if(niz[i]>niz[j]){
