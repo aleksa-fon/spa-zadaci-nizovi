@@ -43,13 +43,12 @@ public class Nizovi {
     }
 
     //5. zadatak: Inverzija niza
-    public int invertujNiz(int niz[]){
+    public void invertujNiz(int[] niz){
         for(int i = 0; i<niz.length/2; i++){
             int pom = niz[i];
             niz[i] = niz[niz.length-i-1];
             niz[niz.length-i-1] = pom;
         }
-        return niz[];
     }
 
     //6. zadatak: sortiranje u rastućem porteku
@@ -63,5 +62,27 @@ public class Nizovi {
                 }
             }
         }
+    }
+
+    //7. zadatak: zbir tri najveća
+    public int zbirTriNajveca(int niz[]){
+        if (niz.length==3){
+            return niz[0]+niz[1]+niz[2];
+        }
+        int e1 = Integer.MIN_VALUE, e2=Integer.MIN_VALUE, e3= Integer.MIN_VALUE;
+        for (int i = 0; i <niz.length;i++){
+            if (niz[i]>=e1){
+                e3=e2;
+                e2 = e1;
+                e1 = niz[i];
+            }
+            else if (niz[i]>=e2){
+                e3=e2;
+                e2 = niz[i];
+            } else if (niz[i]>=e3){
+                e3 = niz[i];
+            }
+        }
+        return e1+e2+e3;
     }
 }
