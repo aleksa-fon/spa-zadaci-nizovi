@@ -1,6 +1,6 @@
 public class Nizovi {
     //1. ZADATAK: Napiši funkciju za ispis niza
-    public void ispisiNiz(int niz[]){
+    public void ispisiNiz(int[] niz){
         if (niz == null || niz.length == 0) throw new RuntimeException("Niz ne sme biti null i prazan");
         for (int i = 0;  i<niz.length; i++){
             System.out.print(niz[i] + " ");
@@ -9,7 +9,7 @@ public class Nizovi {
     }
 
     //2. zadatak: Vrati prosek
-    public double vratiProsek(int niz[]){
+    public double vratiProsek(int[] niz){
         if (niz.length==0 || niz==null) throw new RuntimeException("Niz ne sme da bude null ili prazan");
         int zbir=0;
         for (int i = 0; i<niz.length; i++){
@@ -19,7 +19,7 @@ public class Nizovi {
     }
 
     //3. zadatak: Napiši funkciju koja vraća najmanji element
-    public int vratiNajmanji(int niz[]){
+    public int vratiNajmanji(int[] niz){
         if (niz.length==0 || niz==null) throw new RuntimeException("Niz ne sme da bude null ili prazan");
         int najmanji = Integer.MAX_VALUE;
         for (int i = 0; i < niz.length; i++){
@@ -29,7 +29,7 @@ public class Nizovi {
     }
 
     //4. zadatak: Vrati indeks najveceg
-    public int vratiIndeksNajveceg(int niz[]){
+    public int vratiIndeksNajveceg(int[] niz){
         if (niz.length==0 || niz==null) throw new RuntimeException("Niz ne sme da bude null ili prazan");
         int najveci = Integer.MIN_VALUE;
         int indeksNajveceg = 0;
@@ -52,7 +52,7 @@ public class Nizovi {
     }
 
     //6. zadatak: sortiranje u rastućem porteku
-    public void sortirajRastuce(int niz[]){
+    public void sortirajRastuce(int[] niz){
         for(int i = 0; i<niz.length-1; i++){
             for(int j = i+1; j<niz.length;j++){
                 if(niz[i]>niz[j]){
@@ -65,7 +65,7 @@ public class Nizovi {
     }
 
     //7. zadatak: zbir tri najveća
-    public int zbirTriNajveca(int niz[]){
+    public int zbirTriNajveca(int[] niz){
         if (niz.length==3){
             return niz[0]+niz[1]+niz[2];
         }
@@ -90,6 +90,16 @@ public class Nizovi {
 
     //9. zadatak: traže se indeksi. Isti model kao sa e.
 
-    
+    //10. zadatak (ISPITNI ZADATAK): Svi negativni na početak, pozitivni na kraj. Više bodova u jednom prolazu
+    public void negativniPozitivni(int[] niz){
+        int indeksSaPocetka = 0;
+        for (int i = 0; i < niz.length; i++){
+            if (niz[i]<0){
+                int pom = niz[i];
+                niz[indeksSaPocetka++] = niz[i];
+                niz[i] = pom;
+            }
+        }
+    }
 }
 
