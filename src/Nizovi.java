@@ -1,0 +1,49 @@
+public class Nizovi {
+    //1. ZADATAK: Napiši funkciju za ispis niza
+    public void ispisiNiz(int niz[]){
+        if (niz == null || niz.length == 0) throw new RuntimeException("Niz ne sme biti null i prazan");
+        for (int i = 0;  i<niz.length; i++){
+            System.out.print(niz[i] + " ");
+        }
+        System.out.println();
+    }
+
+    //2. zadatak: Vrati prosek
+    public double vratiProsek(int niz[]){
+        if (niz.length==0 || niz==null) throw new RuntimeException("Niz ne sme da bude null ili prazan");
+        int zbir=0;
+        for (int i = 0; i<niz.length; i++){
+            zbir += niz[i];
+        }
+        return (double) zbir / niz.length;
+    }
+
+    //3. zadatak: Napiši funkciju koja vraća najmanji element
+    public int vratiNajmanji(int niz[]){
+        if (niz.length==0 || niz==null) throw new RuntimeException("Niz ne sme da bude null ili prazan");
+        int najmanji = Integer.MAX_VALUE;
+        for (int i = 0; i < niz.length; i++){
+            if (niz[i]<najmanji) najmanji = niz[i];
+        }
+        return najmanji;
+    }
+
+    //4. zadatak: Vrati indeks najveceg
+    public int vratiIndeksNajveceg(int niz[]){
+        if (niz.length==0 || niz==null) throw new RuntimeException("Niz ne sme da bude null ili prazan");
+        int najveci = Integer.MIN_VALUE;
+        int indeksNajveceg = 0;
+        for (int i = 0; i<niz.length; i++){
+            if (najveci<niz[i]){
+                najveci = niz[i];
+                indeksNajveceg = i;
+            }
+        }
+        return indeksNajveceg;
+    }
+
+    //5. zadatak: Inverzija niza
+    public int invertujNiz(int niz[]){
+
+    }
+}
